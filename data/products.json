@@ -1,0 +1,145 @@
+[
+  {
+    "id": "aurora-headphones",
+    "name": "Aurora ANC Headphones",
+    "category": "Audio",
+    "price": 349,
+    "description": "Studio-grade wireless headphones with adaptive noise cancellation, spatial audio, and all-day comfort.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=85",
+    "featured": true,
+    "specifications": {
+      "Battery": "42 hours",
+      "Connectivity": "Bluetooth 5.4, USB-C",
+      "Drivers": "40mm graphene",
+      "Weight": "254g"
+    }
+  },
+  {
+    "id": "nova-watch-pro",
+    "name": "Nova Watch Pro",
+    "category": "Wearables",
+    "price": 429,
+    "description": "Premium titanium smartwatch with health tracking, dual-frequency GPS, and sapphire glass.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=85",
+    "featured": true,
+    "specifications": {
+      "Display": "1.5 inch AMOLED",
+      "Battery": "7 days",
+      "Sensors": "ECG, SpO2, temperature",
+      "Water Resistance": "10 ATM"
+    }
+  },
+  {
+    "id": "vertex-drone-4k",
+    "name": "Vertex Drone 4K",
+    "category": "Cameras",
+    "price": 899,
+    "description": "Foldable aerial camera system with stabilized 4K HDR capture and intelligent subject tracking.",
+    "image": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=1200&q=85",
+    "featured": true,
+    "specifications": {
+      "Camera": "4K HDR, 60fps",
+      "Flight Time": "38 minutes",
+      "Range": "12 km",
+      "Stabilization": "3-axis gimbal"
+    }
+  },
+  {
+    "id": "pulsebuds-max",
+    "name": "PulseBuds Max",
+    "category": "Audio",
+    "price": 219,
+    "description": "Compact earbuds with lossless wireless audio, voice isolation, and a pocket charging capsule.",
+    "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=1200&q=85",
+    "specifications": {
+      "Battery": "30 hours with case",
+      "Codec": "LC3 Plus",
+      "Noise Control": "Hybrid ANC",
+      "Charging": "Qi and USB-C"
+    }
+  },
+  {
+    "id": "matrix-mini-projector",
+    "name": "Matrix Mini Projector",
+    "category": "Home Tech",
+    "price": 579,
+    "description": "Portable laser projector with automatic keystone correction and cinematic 120-inch projection.",
+    "image": "https://images.unsplash.com/photo-1626379953822-baec19c3accd?auto=format&fit=crop&w=1200&q=85",
+    "specifications": {
+      "Resolution": "1080p laser",
+      "Brightness": "900 ANSI lumens",
+      "Audio": "Dual 8W speakers",
+      "Projection": "40 to 120 inches"
+    }
+  },
+  {
+    "id": "orbit-mechanical-keyboard",
+    "name": "Orbit Mechanical Keyboard",
+    "category": "Accessories",
+    "price": 189,
+    "description": "Low-profile aluminum keyboard with hot-swappable switches, tri-mode connectivity, and soft RGB lighting.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1200&q=85",
+    "specifications": {
+      "Layout": "75%",
+      "Switches": "Hot-swappable tactile",
+      "Connectivity": "2.4GHz, Bluetooth, USB-C",
+      "Battery": "4000mAh"
+    }
+  },
+  {
+    "id": "zenhub-smart-speaker",
+    "name": "ZenHub Smart Speaker",
+    "category": "Home Tech",
+    "price": 259,
+    "description": "Room-filling smart speaker with privacy-first voice controls and adaptive acoustic tuning.",
+    "image": "https://images.unsplash.com/photo-1543512214-318c7553f230?auto=format&fit=crop&w=1200&q=85",
+    "specifications": {
+      "Audio": "360 degree spatial sound",
+      "Microphones": "Far-field array",
+      "Connectivity": "Wi-Fi 6, Bluetooth",
+      "Controls": "Touch and voice"
+    }
+  },
+  {
+    "id": "creator-cam-stream",
+    "name": "CreatorCam Stream",
+    "category": "Cameras",
+    "price": 299,
+    "description": "AI-powered 4K webcam for creators with auto-framing, background blur, and studio microphone array.",
+    "image": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?auto=format&fit=crop&w=1200&q=85",
+    "specifications": {
+      "Resolution": "4K at 30fps",
+      "Lens": "Wide f/1.8 glass",
+      "Focus": "AI autofocus",
+      "Mount": "Magnetic desk and monitor"
+    }
+  },
+  {
+    "id": "voltpack-gan-charger",
+    "name": "VoltPack GaN Charger",
+    "category": "Accessories",
+    "price": 119,
+    "description": "Ultra-compact 140W GaN charger with intelligent power distribution for laptops, tablets, and phones.",
+    "image": "https://images.unsplash.com/photo-1615529328331-f8917597711f?auto=format&fit=crop&w=1200&q=85",
+    "specifications": {
+      "Output": "140W max",
+      "Ports": "3 USB-C, 1 USB-A",
+      "Protection": "Thermal and surge control",
+      "Cable": "Braided 240W USB-C"
+    }
+  },
+  {
+    "id": "lumos-desk-panel",
+    "name": "Lumos Desk Panel",
+    "category": "Accessories",
+    "price": 169,
+    "description": "Edge-lit creator desk light with adaptive color temperature, app scenes, and magnetic mounting.",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1200&q=85",
+    "specifications": {
+      "Brightness": "1800 lux",
+      "Temperature": "2700K to 6500K",
+      "Controls": "Dial, app, and presets",
+      "Mount": "Clamp and magnetic base"
+    }
+  }
+]
